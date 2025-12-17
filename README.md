@@ -13,6 +13,12 @@ The emphasis is on **test design quality, clarity, and maintainability**, not on
 
 ---
 
+## Prerequisites
+- Node.js 14.x (tested during development)
+- npm 6.x
+
+---
+
 ## Tech Stack
 - WebdriverIO
 - Cucumber (BDD)
